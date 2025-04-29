@@ -19,19 +19,57 @@
   設定はコンポーネントベース。プレハブ化可能で再利用性も高いです。
 
 - **より人間らしい動きに**  
-  静的なポーズでも動的に変換し、生きているような自然な動作に変化させます。
+  動きのないポーズを、自動で動画撮影に最適化された自然な動きに変換します。
 
 - **許諾なしで再配布OK**  
-  アニメーションやポーズデータの配布に、許諾なしで使うことができます。
+  アニメーションやポーズデータの配布に、商用・非商用問わず許諾なしで使うことができます。
 
 ---
 
 ## 📦 導入方法
 
-APL は **VCC (VRChat Creator Companion)** 経由で導入可能です。  
+APL は 2つの方法で導入することができます。
+**VCC (VRChat Creator Companion)** 経由の導入がおすすめです。  
+
+◆ VCC経由での入手
 以下の手順でセットアップしてください：
 
-1. VCC に [APLを追加](https://hhotatea.github.io/AvatarPoseLibrary/)。
+1. VCC を開き、_Settings_ に移動します
+
+2. _Packages_ タブをクリックします
+
+3. _Add Repository_ をクリックします
+
+4. 表示された入力欄に、以下に示されている URL を貼り付けます
+```
+https://HhotateA.github.io/AvatarPoseLibrary/index.json
+```
+
+5. _Add_ をクリックします
+
+6. リポジトリ情報を確認し、_I Understand_ をクリックします
+
+7. 任意のプロジェクトの _Manage Project_ を開き、APLを追加してください。
+
+◆ UnityPackage経由での入手
+以下の手順でセットアップしてください：
+
+1. あらかじめ以下の依存パッケージをプロジェクトに加えておく。
+
+`
+       "com.vrchat.avatars": "3.8.0",
+       "nadena.dev.ndmf": "1.7.9",
+       "nadena.dev.modular-avatar": "1.12.5"
+`
+
+2. 下の URL から _UnityPackage_ を入手する。
+
+`https://github.com/HhotateA/AvatarPoseLibrary/releases/latest/`
+
+3. 任意のUnityProjectを開き、UnityPackageをドラッグアンドドロップする。
+
+4. 追加されるファイルを確認し、_Import_ をクリックする。
+
 
 ---
 
