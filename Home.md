@@ -7,7 +7,7 @@
 ## ✨ 特徴
 
 - **パラメーター数を最小限に最適化**  
-  複数のメニューを統合し、Animation を管理する Int パラメーターを最小限にします。
+  複数のメニューを統合し、制御する Int パラメーターを最小限にします。
 
 - **サムネイル撮影機能**  
   アニメーションごとに自動でサムネイルを撮影し、メニュー画像を差し替え可能。
@@ -31,44 +31,33 @@
 APL は 2つの方法で導入することができます。
 **VCC (VRChat Creator Companion)** 経由の導入がおすすめです。  
 
-◆ VCC経由での入手
-以下の手順でセットアップしてください：
+### 1. VCC 経由での導入
 
-1. VCC を開き、_Settings_ に移動します
+1. VCC を開き、**Settings** に移動  
+2. **Packages** タブをクリック  
+3. **Add Repository** をクリック  
+4. 入力欄に以下の URL を貼り付け  
+   ```text
+   https://HhotateA.github.io/AvatarPoseLibrary/index.json
+   ```  
+5. **Add** をクリック  
+6. リポジトリ情報を確認し、**I Understand** をクリック  
+7. 任意のプロジェクトの **Manage Project** から APL を追加
 
-2. _Packages_ タブをクリックします
+### 2. UnityPackage 経由での導入
 
-3. _Add Repository_ をクリックします
-
-4. 表示された入力欄に、以下に示されている URL を貼り付けます
-```
-https://HhotateA.github.io/AvatarPoseLibrary/index.json
-```
-
-5. _Add_ をクリックします
-
-6. リポジトリ情報を確認し、_I Understand_ をクリックします
-
-7. 任意のプロジェクトの _Manage Project_ を開き、APLを追加してください。
-
-◆ UnityPackage経由での入手
-以下の手順でセットアップしてください：
-
-1. あらかじめ以下の依存パッケージをプロジェクトに加えておく。
-
-`
-       "com.vrchat.avatars": "3.8.0",
-       "nadena.dev.ndmf": "1.7.9",
-       "nadena.dev.modular-avatar": "1.12.5"
-`
-
-2. 下の URL から _UnityPackage_ を入手する。
-
-`https://github.com/HhotateA/AvatarPoseLibrary/releases/latest/`
-
-3. 任意のUnityProjectを開き、UnityPackageをドラッグアンドドロップする。
-
-4. 追加されるファイルを確認し、_Import_ をクリックする。
+1. あらかじめ以下の依存パッケージをプロジェクトに追加しておく  
+   ```json
+   "com.vrchat.avatars": "3.8.0",
+   "nadena.dev.ndmf": "1.7.9",
+   "nadena.dev.modular-avatar": "1.12.5"
+   ```
+2. 下記 URL から UnityPackage を取得  
+   ```text
+   https://github.com/HhotateA/AvatarPoseLibrary/releases/latest/
+   ```
+3. 任意の Unity プロジェクトを開き、UnityPackage をドラッグ＆ドロップ  
+4. 追加ファイルを確認し、**Import** をクリック
 
 
 ---
