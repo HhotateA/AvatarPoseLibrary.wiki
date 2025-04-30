@@ -1,9 +1,8 @@
-![banner](https://github.com/user-attachments/assets/7b9e02a8-c880-40bb-9c6d-8a87fb080075)
-
 # Avatar Pose Library (APL)
 
 **AvatarPoseLibrary (APL)** は、Unity 上で VRChat 向けのアバター用のポーズを管理・適用するためのツールです。アバターのポーズを効率的に制御し、VRChat アバターの制作やカスタマイズを支援します。
 
+![banner](https://github.com/user-attachments/assets/7b9e02a8-c880-40bb-9c6d-8a87fb080075)
 ---
 
 ## ✨ 特徴
