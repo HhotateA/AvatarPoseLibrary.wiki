@@ -44,7 +44,7 @@ GitHub の Issues や PR を通じてご参加ください。
 - メインプログラム作成：ほたてねこまじん  
 https://www.hhotatea.com/work/
 
-- ロゴ作成：ろーてく  
+- ロゴ作成：lowteq  
 https://x.com/lowteq_neko
 
 - ストア作成：meron-farm  
