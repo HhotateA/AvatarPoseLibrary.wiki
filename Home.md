@@ -38,3 +38,14 @@ https://hhotatea.github.io/AvatarPoseLibrary/
 
 バグ報告・機能提案・プルリクエストは歓迎です！  
 GitHub の Issues や PR を通じてご参加ください。
+
+## 👯 製作メンバー
+
+- メインプログラム作成：ほたてねこまじん  
+https://www.hhotatea.com/work/
+
+- ロゴ作成：ろーてく  
+https://x.com/lowteq_neko
+
+- ストア作成：meron-farm  
+https://meronfarm.booth.pm/
