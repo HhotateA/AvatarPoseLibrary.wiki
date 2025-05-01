@@ -5,7 +5,7 @@
 ![banner](https://github.com/user-attachments/assets/7b9e02a8-c880-40bb-9c6d-8a87fb080075)
 ---
 
-https://hhotatea.github.io/AvatarPoseLibrary/
+配布サイト => https://hhotatea.github.io/AvatarPoseLibrary/
 
 ## ✨ 特徴
 
