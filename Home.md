@@ -49,3 +49,9 @@ https://x.com/lowteq_neko
 
 - ストア作成：meron-farm  
 https://meronfarm.booth.pm/
+
+## 💓 Special Thanks
+
+- 「」
+
+- 「」
