@@ -52,6 +52,9 @@ https://meronfarm.booth.pm/
 
 ## 💓 Special Thanks
 
+リリース前テストに参加してくださった方々に、感謝申し上げます。
+
+（以下敬称略）
 
 - 夜嵐蝶Alma
 
@@ -82,5 +85,3 @@ https://meronfarm.booth.pm/
 - 鉢-bit（はちびっと）
 
 - 
-
-以上敬称略
