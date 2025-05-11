@@ -52,6 +52,35 @@ https://meronfarm.booth.pm/
 
 ## 💓 Special Thanks
 
-- 「」
 
-- 「」
+- 夜嵐蝶Alma
+
+- くぬぎ。
+
+- 犬井ぬい
+
+- ようまい
+
+- Horanghwa
+
+- しなも
+
+- テル
+
+- かみやのしっぽ
+
+- Tiah ArtifactA
+
+- renrenV
+
+- メヒティス
+
+- ekureaa
+
+- 文月あまま
+
+- 鉢-bit（はちびっと）
+
+- 
+
+以上敬称略
