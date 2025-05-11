@@ -84,4 +84,10 @@ https://meronfarm.booth.pm/
 
 - 鉢-bit（はちびっと）
 
-- 
+- 月の涙
+
+- 三島ひあか
+
+- mesiro
+
+- Nick Y
