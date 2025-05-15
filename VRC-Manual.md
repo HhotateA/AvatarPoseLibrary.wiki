@@ -49,6 +49,6 @@
 
 - 移動抑制を有効にすると、コントローラーでの移動が無効になります。
 
-![スクリーンショット 2025-04-30 050127](https://github.com/user-attachments/assets/a9060e6b-7d19-48e9-ae1b-12bb7eabfc74)
+![menu_5](https://github.com/user-attachments/assets/a9060e6b-7d19-48e9-ae1b-12bb7eabfc74)
 
 
