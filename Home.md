@@ -103,3 +103,7 @@ https://meronfarm.booth.pm/
 - mesiro
 
 - Nick Y
+
+- かにまよ_VRC
+
+- fafa_vrc
