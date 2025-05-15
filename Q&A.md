@@ -5,7 +5,7 @@
 APLは完全無料で提供されており、商用・非商用問わず使用可能です。  
 再配布や改変にも許可は必要ありませんが、作者への支援やクレジット記載は大歓迎です！
 
-ロゴの使用に関しては、[ロゴ使用ガイドライン](https://github.com/HhotateA/AvatarPoseLibrary/wiki/4.-Logo-Guidelines#4-%E5%95%86%E5%93%81%E3%83%9A%E3%83%BC%E3%82%B8%E4%BD%9C%E6%88%90%E3%82%AC%E3%82%A4%E3%83%89)をご覧ください。
+ロゴの使用に関しては、[ロゴ使用ガイドライン](https://github.com/HhotateA/AvatarPoseLibrary/wiki/Logo-Guidelines)をご覧ください。
 
 ---
 
