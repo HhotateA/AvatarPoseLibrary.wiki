@@ -1,5 +1,5 @@
 ### [🏠ホーム](https://github.com/HhotateA/AvatarPoseLibrary/wiki)  
-### [📦 導入方法](https://github.com/HhotateA/AvatarPoseLibrary/wiki/Logo-Guideline)  
+### [📦 導入方法](https://github.com/HhotateA/AvatarPoseLibrary/wiki/How to Install)  
 ### [🔧 クリエイター向けマニュアル](https://github.com/HhotateA/AvatarPoseLibrary/wiki/Unity-Manual)  
 ### [👬 ユーザー向けマニュアル](https://github.com/HhotateA/AvatarPoseLibrary/wiki/VRC-Manual)  
 ### [🚩 ロゴ使用ガイドライン](https://github.com/HhotateA/AvatarPoseLibrary/wiki/Logo-Guidelines)  
