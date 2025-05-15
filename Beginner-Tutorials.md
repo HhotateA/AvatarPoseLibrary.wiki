@@ -5,7 +5,7 @@
 このチュートリアルでは、「Avatar Pose Library」（以下APL）の導入から、Unity上での設定、そしてVRChatでの使用まで、できる限り詳しくご案内します。
 Unityやアバターの改変に慣れていない方でも安心して進められるよう、画像つきで解説します。
 
-動画チュートリアル：https://youtu.be/So2hPgaFGbo
+動画チュートリアル：https://youtu.be/t20XgqlIZPg
 
 ## APLのインストール
 
