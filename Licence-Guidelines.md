@@ -26,7 +26,7 @@
 ## 4. 注意事項
 
 - **商標・ロゴ利用**  
-  APL のロゴや商標を使用する際は、[ロゴ使用ガイドライン](./LICENSE-LOGO.md) をご参照ください。  
+  APL のロゴや商標を使用する際は、[ロゴ使用ガイドライン](https://github.com/HhotateA/AvatarPoseLibrary/wiki/Logo-Guidelines) をご参照ください。  
 - **ライセンス混在**  
   APL を組み込む際に他ライブラリを併用する場合、それぞれのライセンス条件を遵守してください。
 
