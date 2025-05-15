@@ -46,28 +46,27 @@ Unityやアバターの改変に慣れていない方でも安心して進めら
 
 4. 作成されたGameObjectがHierarchyにあることを確認してください。
 
-![１](https://github.com/user-attachments/assets/92fc095a-c3f7-4902-8f54-f628bb6efc7c)
+![unity_1](https://github.com/user-attachments/assets/e347a58f-fb18-4a89-a212-a7cd21a8dad4)
 
 ### ② APLコンポーネントを追加する
 
-1. 作成したGameObjectを選択します。
+5. 作成したGameObjectを選択します。
 
-2. Inspectorウィンドウで「Add Component」ボタンをクリック。
+6. Inspectorウィンドウで「Add Component」ボタンをクリック。
 
-3. 検索欄に「Avatar Pose Library」と入力。
+7. 検索欄に「Avatar Pose Library」と入力。
 
-4. 表示されたコンポーネントを選択します。
+8. 表示されたコンポーネントを選択します。
 
-![2](https://github.com/user-attachments/assets/34aebbf4-3b8a-4e12-bbd3-12a750ce564f)
+![unity_2](https://github.com/user-attachments/assets/5b632f6f-411f-4db4-b90c-502d4fb7ebd7)
 
 ### ③ APLの設定方法
 
-「Avatar Pose Library」コンポーネントが追加されます。
-　ここでは次のようなオプションが設定可能です：
+9. 「Avatar Pose Library」コンポーネントが追加されます。
 
-カテゴリーを追加するには、右上の「＋」ボタンをクリックします。
+10. カテゴリーを追加するには、右上の「＋」ボタンをクリックします。
 
-![3](https://github.com/user-attachments/assets/631b6d72-c2ca-4045-ac50-8ac6d9c5f24a)
+![unity_3](https://github.com/user-attachments/assets/22e3746b-dc77-45f0-a2bb-77c52b54765f)
 
 ### ④ ポーズの登録方法
 
@@ -97,7 +96,7 @@ Unityやアバターの改変に慣れていない方でも安心して進めら
 
 ⑫ Drop Area：AnimationClipをドラッグ＆ドロップして追加できます
 
-![4](https://github.com/user-attachments/assets/5ac99c3f-638e-4aab-a4aa-297f60cf4b77)
+![unity_4](https://github.com/user-attachments/assets/5ac99c3f-638e-4aab-a4aa-297f60cf4b77)
 
 ## 🎮 VRChatでの操作
 
@@ -118,20 +117,25 @@ Unityやアバターの改変に慣れていない方でも安心して進めら
 4. ポーズを選択すると即時再生されます  
 　AnimationClipの内容に応じて、ポーズが適用されます。  
 
+![vrc_1](https://github.com/user-attachments/assets/8f9972b7-11ac-4963-84e5-23bbac4f21d2)
+
 ### 使用中のオプション機能（Unityで設定した内容が反映）
 
 APLには、ポーズ再生中に有効となる以下の機能があります：
 
-- Speed調整が有効な場合:  
+- Reset:  
+　現在再生中のポーズアニメーションを中断し、設定をリセットします。
+
+- Height（高さ調整）が有効な場合:  
+　アバターの足元の高さを自動で調整。地面にめり込んだり浮いたりするのを防ぎます。
+
+- Speed（再生速度）調整が有効な場合:  
 　アニメーションの速度を指定できます。  
-　静止アニメーションの場合は、ここの数値を高めるとアニメーションにノイズが乗り、人間らしい動きになります。
+　静止アニメーションの場合は、ここの数値を高めるとアニメーションにノイズが乗り、人間らしい動きになります。  
+  ※ 50% が初期設定速度、100%で初期設定速度の2倍速となります。
 
 - Mirror（左右反転）が有効な場合:  
 　同じポーズを左右反転して再生可能です。  
 　右向きのポーズを左向きに変えるなど、バリエーションを増やせます。
 
-- Height（高さ調整）が有効な場合:  
-　アバターの足元の高さを自動で調整。地面にめり込んだり浮いたりするのを防ぎます。
-
-- Reset:  
-　現在再生中のポーズアニメーションを中断し、設定をリセットします。
+![vrc_2](https://github.com/user-attachments/assets/e070ad64-3e7d-4977-a35b-2fec278f126d)
