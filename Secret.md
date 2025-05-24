@@ -4,22 +4,6 @@
 特に自分でメニューを組むことも出来るみなさん向けの、用途が限定的な機能になります。  
 **※ これらの機能は全て、サポート対象外です。**  
 
-## メインアイコンの変更
-![secret_1](https://github.com/user-attachments/assets/1f5841bc-6470-4c20-8ef7-a10d5bb477df)  
-
-- メインメニューのアイコンを変更することができます。  
-
-- 再配布時にはできるだけ変更しないでいただきたい項目ですが、一応出来るので……  
-
-### 手順
-
-① **Inspector を DebugMode へ。**  
-
-② **APL コンポーネントのiconの項目を差し替える。**  
-
-![secret_2](https://github.com/user-attachments/assets/f2449f76-dc85-4793-b5de-43656536034d)
-![secret_3](https://github.com/user-attachments/assets/3bf2fc12-80f4-499f-b030-ce701770f00f)  
-
 
 ## メニューの階層化
 
@@ -98,3 +82,21 @@
 ② 各項目を変更する。
 
 ![secret_8](https://github.com/user-attachments/assets/2a03138b-55aa-45ef-ae65-c8f9213008e3)
+
+
+## メインアイコンの変更
+![secret_1](https://github.com/user-attachments/assets/1f5841bc-6470-4c20-8ef7-a10d5bb477df)  
+
+- メインメニューのアイコンを変更することができます。  
+
+- 再配布時にはできるだけ変更しないでいただきたい項目ですが、一応出来るので……  
+
+### 手順
+
+① **Inspector を DebugMode へ。**  
+
+② **APL コンポーネントのiconの項目を差し替える。**  
+
+![secret_2](https://github.com/user-attachments/assets/f2449f76-dc85-4793-b5de-43656536034d)
+![secret_3](https://github.com/user-attachments/assets/3bf2fc12-80f4-499f-b030-ce701770f00f)  
+
