@@ -11,6 +11,8 @@
 
 - 最低限Menu Installerの挙動がわかる方向けです。  
 
+※ メニュー統合の対象外となります。
+
 ### 手順
 
 ① Inspector を DebugMode へ  
