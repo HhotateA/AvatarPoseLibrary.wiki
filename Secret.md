@@ -26,6 +26,11 @@
 
 ③ 同様のVRC_Expression_Menuを用いて、サブメニューを作成します。  
 
+Data.target : APLメニュー自体の位置変更  
+Data.setting : APL設定フォルダーのメニュー位置  
+Category.target : カテゴリーのメニュー位置  
+Pose.target : ポーズのメニュー位置  
+
 ![secret_4](https://github.com/user-attachments/assets/288f49ab-cf54-4176-8da4-5977f1616e85)
 ![secret_5](https://github.com/user-attachments/assets/9e866188-ba3a-44ed-ba05-90790377c9dd)
 
