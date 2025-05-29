@@ -43,6 +43,7 @@ Pose.target : ポーズのメニュー位置
 
 - 挙動が不安定なため、Resetと併用してください。
 
+- メインのAnimationClipが空の場合、ポーズ内のBeforeAnimationClipの最終フレームかAfterAnimationClipの最初のフレームがコピーされます。
 
 ### 手順
 
