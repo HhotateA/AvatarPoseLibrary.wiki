@@ -44,7 +44,7 @@ Unityやアバターの改変に慣れていない方でも安心して進めら
 
 3. 「Create Empty」を選択します。
 
-4. 作成されたGameObjectがHierarchyにあることを確認してください。
+4. 作成したGameObjectをドラッグ&ドロップし、アバターの子オブジェクトにします。
 
 ![unity_1](https://github.com/user-attachments/assets/e347a58f-fb18-4a89-a212-a7cd21a8dad4)
 
